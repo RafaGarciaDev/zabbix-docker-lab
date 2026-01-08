@@ -1,0 +1,13 @@
+# Docker
+*.log
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Volumes (se algum dia mapear)
+mysql_data/
